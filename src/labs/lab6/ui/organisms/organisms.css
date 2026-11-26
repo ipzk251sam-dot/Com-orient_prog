@@ -1,0 +1,49 @@
+.ds-filter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: var(--ds-space-4);
+  align-items: end;
+}
+
+.ds-filter-actions {
+  display: flex;
+}
+
+.ds-filter-actions .ds-btn {
+  width: 100%;
+}
+
+.ds-table-scroll {
+  overflow-x: auto;
+}
+
+.ds-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-family: var(--ds-font-sans);
+  font-size: var(--ds-font-size-sm);
+}
+
+.ds-table th {
+  padding: var(--ds-space-3) var(--ds-space-4);
+  font-weight: var(--ds-font-weight-semibold);
+  color: var(--ds-text-secondary);
+  background-color: var(--ds-bg-subtle);
+  border-bottom: 1px solid var(--ds-border-default);
+}
+
+.ds-table td {
+  padding: var(--ds-space-3) var(--ds-space-4);
+  color: var(--ds-text-primary);
+  border-bottom: 1px solid var(--ds-border-subtle);
+}
+
+.ds-table__row--clickable {
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.ds-table__row--clickable:hover td {
+  background-color: var(--ds-bg-hover);
+}

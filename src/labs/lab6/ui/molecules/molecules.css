@@ -1,0 +1,95 @@
+.ds-card {
+  background-color: var(--ds-bg-surface);
+  border: 1px solid var(--ds-border-subtle);
+  border-radius: var(--ds-radius-md);
+  box-shadow: var(--ds-shadow-sm);
+  font-family: var(--ds-font-sans);
+}
+
+.ds-card--pad-sm {
+  padding: var(--ds-space-3);
+}
+
+.ds-card--pad-md {
+  padding: var(--ds-space-5);
+}
+
+.ds-card--pad-lg {
+  padding: var(--ds-space-6);
+}
+
+.ds-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--ds-space-4);
+  margin-bottom: var(--ds-space-4);
+  flex-wrap: wrap;
+}
+
+.ds-card__title {
+  margin: 0;
+  font-size: var(--ds-font-size-lg);
+  font-weight: var(--ds-font-weight-semibold);
+  color: var(--ds-text-primary);
+}
+
+.ds-card__subtitle {
+  margin: var(--ds-space-1) 0 0;
+  font-size: var(--ds-font-size-xs);
+  color: var(--ds-text-secondary);
+}
+
+.ds-card__body {
+  color: var(--ds-text-primary);
+}
+
+/* FormField */
+.ds-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-space-2);
+  font-family: var(--ds-font-sans);
+}
+
+.ds-field__label {
+  font-size: var(--ds-font-size-xs);
+  font-weight: var(--ds-font-weight-semibold);
+  color: var(--ds-text-secondary);
+}
+
+.ds-field__error {
+  font-size: var(--ds-font-size-xs);
+  color: var(--ds-color-danger);
+}
+
+/* KpiCard */
+.ds-kpi {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-space-2);
+}
+
+.ds-kpi__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--ds-space-2);
+}
+
+.ds-kpi__title {
+  font-size: var(--ds-font-size-sm);
+  font-weight: var(--ds-font-weight-medium);
+  color: var(--ds-text-secondary);
+}
+
+.ds-kpi__value {
+  font-size: var(--ds-font-size-xl);
+  font-weight: var(--ds-font-weight-bold);
+  color: var(--ds-text-primary);
+}
+
+.ds-kpi__meta {
+  font-size: var(--ds-font-size-xs);
+  color: var(--ds-text-secondary);
+}

@@ -1,0 +1,98 @@
+.ds-root,
+[data-ds-theme='light'] {
+  /* Палітра */
+  --ds-color-blue-500: #2563eb;
+  --ds-color-blue-600: #1d4ed8;
+  --ds-color-blue-100: #dbeafe;
+  --ds-color-red-500: #dc2626;
+  --ds-color-red-600: #b91c1c;
+  --ds-color-red-100: #fee2e2;
+  --ds-color-green-600: #16a34a;
+  --ds-color-green-100: #dcfce7;
+  --ds-color-amber-500: #d97706;
+  --ds-color-amber-100: #fef3c7;
+
+  /* Семантичні кольори (світла тема) */
+  --ds-bg-canvas: #f8fafc;
+  --ds-bg-surface: #ffffff;
+  --ds-bg-subtle: #f1f5f9;
+  --ds-bg-hover: #e2e8f0;
+  --ds-text-primary: #0f172a;
+  --ds-text-secondary: #475569;
+  --ds-text-inverse: #ffffff;
+  --ds-border-default: #cbd5e1;
+  --ds-border-subtle: #e2e8f0;
+
+  --ds-color-primary: var(--ds-color-blue-500);
+  --ds-color-primary-hover: var(--ds-color-blue-600);
+  --ds-color-primary-soft: var(--ds-color-blue-100);
+
+  --ds-color-danger: var(--ds-color-red-500);
+  --ds-color-danger-hover: var(--ds-color-red-600);
+  --ds-color-danger-soft: var(--ds-color-red-100);
+
+  --ds-color-success: var(--ds-color-green-600);
+  --ds-color-success-soft: var(--ds-color-green-100);
+
+  --ds-color-warning: var(--ds-color-amber-500);
+  --ds-color-warning-soft: var(--ds-color-amber-100);
+
+  /* Типографіка */
+  --ds-font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --ds-font-size-xs: 0.75rem;
+  --ds-font-size-sm: 0.875rem;
+  --ds-font-size-md: 1rem;
+  --ds-font-size-lg: 1.25rem;
+  --ds-font-size-xl: 1.5rem;
+  --ds-font-weight-regular: 400;
+  --ds-font-weight-medium: 500;
+  --ds-font-weight-semibold: 600;
+  --ds-font-weight-bold: 700;
+
+  /* Відступи */
+  --ds-space-1: 4px;
+  --ds-space-2: 8px;
+  --ds-space-3: 12px;
+  --ds-space-4: 16px;
+  --ds-space-5: 20px;
+  --ds-space-6: 24px;
+
+  /* Радіуси */
+  --ds-radius-sm: 6px;
+  --ds-radius-md: 10px;
+  --ds-radius-lg: 14px;
+  --ds-radius-pill: 9999px;
+
+  /* Тіні */
+  --ds-shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --ds-shadow-md: 0 4px 10px rgba(15, 23, 42, 0.08);
+}
+
+[data-ds-theme='dark'] {
+  --ds-bg-canvas: #0f172a;
+  --ds-bg-surface: #1e293b;
+  --ds-bg-subtle: #273549;
+  --ds-bg-hover: #334155;
+  --ds-text-primary: #f8fafc;
+  --ds-text-secondary: #94a3b8;
+  --ds-text-inverse: #0f172a;
+  --ds-border-default: #475569;
+  --ds-border-subtle: #334155;
+
+  --ds-color-primary: #3b82f6;
+  --ds-color-primary-hover: #2563eb;
+  --ds-color-primary-soft: rgba(59, 130, 246, 0.2);
+
+  --ds-color-danger: #ef4444;
+  --ds-color-danger-hover: #dc2626;
+  --ds-color-danger-soft: rgba(239, 68, 68, 0.2);
+
+  --ds-color-success: #22c55e;
+  --ds-color-success-soft: rgba(34, 197, 94, 0.2);
+
+  --ds-color-warning: #f59e0b;
+  --ds-color-warning-soft: rgba(245, 158, 11, 0.2);
+
+  --ds-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --ds-shadow-md: 0 6px 14px rgba(0, 0, 0, 0.45);
+}
